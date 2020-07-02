@@ -1,5 +1,6 @@
 # Mirakurun, EPGStationインストール手順 (CentOS)
 このWikiには、PX-W3PE4にて[docker-mirakurun-epgstation](https://github.com/l3tnun/docker-mirakurun-epgstation)を動かすのに必要な作業が書かれています。
+ブランチ`PX-W3PE4`は、PX-W3PE4で動作させるために必要な変更を加えたものです。
 
 * [1. 環境構築](https://github.com/tantanmen23/docker-mirakurun-epgstation/wiki/1.-環境構築)
   * [ソフトウェアRAIDの構築](https://github.com/tantanmen23/docker-mirakurun-epgstation/wiki/1.-環境構築#ソフトウェアraidの構築)
